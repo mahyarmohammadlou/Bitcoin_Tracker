@@ -1,0 +1,59 @@
+# ---- Python basics ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ---- Environments ----
+.venv/
+venv/
+env/
+ENV/
+.python-version
+# dotenv / secrets
+.env
+.env.*
+
+# ---- Packaging / build ----
+build/
+dist/
+wheels/
+*.egg-info/
+*.egg
+*.spec  # PyInstaller
+
+# ---- Caches & tooling ----
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+pip-wheel-metadata/
+pip-log.txt
+
+# ---- Coverage ----
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# ---- Notebooks ----
+.ipynb_checkpoints/
+
+# ---- Logs ----
+logs/
+*.log
+
+# ---- IDE / OS files ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- Optional: data scratch space ----
+# Uncomment if you add local scratch data
+# data/
+# !data/README.md
+
+# ---- Assets ----
+# keep screenshots under version control
+# (do NOT ignore assets/screenshot.png)

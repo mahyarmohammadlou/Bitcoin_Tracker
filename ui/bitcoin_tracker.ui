@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>752</width>
+    <height>634</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* --- کلیات برنامه --- */
+QMainWindow {
+    background-color: #1e1e2f;
+    font-family: &quot;Segoe UI&quot;, &quot;Vazirmatn&quot;, &quot;Tahoma&quot;;
+    font-size: 14px;
+    color: #f5f5f5;
+}
+
+/* --- فریم اصلی --- */
+QFrame#frame {
+    background-color: #2c2c3e;
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid #444;
+}
+
+/* --- لیبل قیمت --- */
+QLabel#priceLabel {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffd369;
+    qproperty-alignment: AlignCenter;
+    padding: 6px;
+}
+
+/* --- دکمه‌ها --- */
+QPushButton {
+    background-color: #3a3a50;
+    color: #f5f5f5;
+    border: 1px solid #555;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+QPushButton:hover {
+    background-color: #50506a;
+    border: 1px solid #888;
+}
+
+QPushButton:pressed {
+    background-color: #646482;
+    border: 1px solid #aaa;
+}
+
+/* --- خط ورودی (حد قیمت) --- */
+QLineEdit#alertLine {
+    background-color: #202030;
+    border: 1px solid #555;
+    border-radius: 6px;
+    padding: 6px;
+    color: #f5f5f5;
+    selection-background-color: #6c63ff;
+    font-size: 14px;
+}
+
+/* --- Dock Widget --- */
+QDockWidget {
+    background: #262636;
+    border: 1px solid #444;
+    titlebar-close-icon: url(:/icons/close.png);
+    titlebar-normal-icon: url(:/icons/undock.png);
+}
+
+QDockWidget::title {
+    text-align: center;
+    background: #33334d;
+    padding: 4px;
+    border-radius: 6px;
+    color: #f5f5f5;
+    font-weight: bold;
+}
+
+/* --- منو بار --- */
+QMenuBar {
+    background-color: #2c2c3e;
+    color: #f5f5f5;
+    border-bottom: 1px solid #444;
+}
+
+QMenuBar::item:selected {
+    background-color: #44445a;
+}
+
+/* --- استاتوس بار --- */
+QStatusBar {
+    background-color: #2c2c3e;
+    color: #cccccc;
+    border-top: 1px solid #444;
+    font-size: 12px;
+}
+</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="horizontalLayout">
+    <item>
+     <widget class="QFrame" name="frame">
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <layout class="QGridLayout" name="gridLayout" rowstretch="2,1,5">
+       <property name="sizeConstraint">
+        <enum>QLayout::SetDefaultConstraint</enum>
+       </property>
+       <item row="1" column="0">
+        <widget class="QLineEdit" name="alertLine">
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+         <property name="placeholderText">
+          <string>Enter alert price</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QPushButton" name="setAlertButton">
+         <property name="text">
+          <string>set alarm</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <widget class="QWidget" name="graphWidget" native="true"/>
+       </item>
+       <item row="0" column="0" colspan="2">
+        <widget class="QLabel" name="priceLabel">
+         <property name="text">
+          <string>TextLabel</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>752</width>
+     <height>26</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
